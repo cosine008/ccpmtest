@@ -4,7 +4,7 @@ status: backlog
 created: 2025-09-18T04:17:41Z
 progress: 0%
 prd: .claude/prds/todo-list-app-pyside6-qml.md
-github: [Will be updated when synced to GitHub]
+github: https://github.com/cosine008/ccpmtest/issues/1
 ---
 
 # Epic: todo-list-app-pyside6-qml
@@ -140,18 +140,17 @@ High-level task categories that will be created:
 6. Obsidian plugin development
 
 ## Tasks Created
-- [ ] 001.md - Database Foundation - SQLite Schema, Models, and Data Access Layer (parallel: false, 6 hours)
-- [ ] 002.md - Core Application Structure - Main Window, Navigation, and Basic QML Framework (parallel: false, 8 hours)
-- [ ] 003.md - Task Management System - CRUD Operations, List Management, and Business Logic (parallel: false, 12 hours)
-- [ ] 004.md - Modern UI Implementation - TickTick-Inspired Interface with Themes and Responsive Design (parallel: false, 16 hours)
-- [ ] 005.md - Notification System - Desktop Notifications, Email Integration, and System Tray (parallel: false, 10 hours)
-- [ ] 006.md - Settings and Configuration - User Preferences, Keyboard Shortcuts, and App Configuration (parallel: true, 30 hours)
-- [ ] 007.md - Team Collaboration Features - List Sharing, User Management, and Permissions (parallel: false, 48 hours)
-- [ ] 008.md - Obsidian Integration Plugin - Bidirectional Linking and Task Synchronization (parallel: true, 32 hours)
-- [ ] 009.md - Performance Optimization - Memory Management, Startup Time, and Large Dataset Handling (parallel: false, 30 hours)
-- [ ] 010.md - Distribution and Packaging - Windows Installer, Documentation, and Deployment (parallel: false, 36 hours)
+- [ ] #7 - Database Foundation - SQLite Schema, Models, and Data Access Layer (parallel: false)
+- [ ] #8 - Core Application Structure - Main Window, Navigation, and Basic QML Framework (parallel: false)
+- [ ] #9 - Task Management System - CRUD Operations, List Management, and Business Logic (parallel: false)
+- [ ] #2 - Modern UI Implementation - TickTick-Inspired Interface with Themes and Responsive Design (parallel: false)
+- [ ] #10 - Notification System - Desktop Notifications, Email Integration, and System Tray (parallel: false)
+- [ ] #11 - Settings and Configuration System (parallel: true)
+- [ ] #4 - Team Collaboration Features (parallel: false)
+- [ ] #5 - Obsidian Integration Plugin (parallel: true)
+- [ ] #6 - Performance Optimization - Memory management, startup time, and large dataset handling (parallel: false)
+- [ ] #3 - Distribution and Packaging - Windows installer, documentation, and deployment (parallel: false)
 
 Total tasks: 10
-Parallel tasks: 2 (006, 008)
+Parallel tasks: 2
 Sequential tasks: 8
-Estimated total effort: 228 hours (approximately 6 weeks for single developer)
